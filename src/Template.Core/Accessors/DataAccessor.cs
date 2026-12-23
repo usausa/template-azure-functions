@@ -14,7 +14,7 @@ public sealed partial class DataAccessor
     [Query]
     public partial ValueTask<List<DataEntity>> QueryDataListAsync(bool? flag, int limit, int offset);
 
-    [QueryFirst]
+    [QueryFirstOrDefault]
     public partial ValueTask<DataEntity?> QueryDataAsync(Guid id);
 
     [Execute]

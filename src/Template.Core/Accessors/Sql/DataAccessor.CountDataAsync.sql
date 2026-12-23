@@ -1,2 +1,5 @@
 SELECT COUNT(*) FROM Data
-WHERE (/*@ flag */0 IS NULL) OR (Flag = /*@ flag */0)
+WHERE 1 = 1
+/*% if (IsNotNull(flag)) { */
+    AND Flag = /*@ flag */0
+/*% } */
